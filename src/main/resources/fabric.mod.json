@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "afkbot",
+  "version": "${version}",
+  "name": "AFK Bot",
+  "description": "Auto-Reconnect nach Server-Restart und kleine Bot-Aufgaben (Kisten durchsuchen, Items nehmen, ausloggen).",
+  "authors": ["QuasarHafen"],
+  "contact": { "sources": "https://github.com/QuasarHafen/AfkBot" },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.afkbot.AfkBot"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
